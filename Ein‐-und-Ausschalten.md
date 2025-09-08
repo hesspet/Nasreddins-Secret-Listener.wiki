@@ -4,3 +4,6 @@ Aufgrund der Baugröße wurde ein Kompromiss eingegangen. Man kann das Device in
 
 Für eine längere Zeit ist es natürlich auf möglich, einfach den Stecker des Akkus herauszusziehen um das Gerät einfach von der Stromversorgung zu trennen.
 
+## Einschalten
+
+![alt](image/device_on.png)
