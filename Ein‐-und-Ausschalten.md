@@ -6,4 +6,4 @@ Für eine längere Zeit ist es natürlich auf möglich, einfach den Stecker des 
 
 ## Einschalten
 
-![alt](image/device_on.png)
+![alt](Images/device_on.png)
