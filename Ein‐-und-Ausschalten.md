@@ -6,4 +6,4 @@ Für eine längere Zeit ist es natürlich auf möglich, einfach den Stecker des 
 
 ## Einschalten
 
-![alt](/Images/device_on.png)
+![alt](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/device_on.png)
