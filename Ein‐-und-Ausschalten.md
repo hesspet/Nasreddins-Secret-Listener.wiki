@@ -11,6 +11,7 @@ Die einzigen zwei Taster auf der Platine sind
 
 ![Buttons vergrößert](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/wemos_pico_buttons.png)
 
+WICHTIG: Soll das Gerät z.B. in Schrumpfschlauch eingeschrumpft werden, so muss man natürlich dafür sorgen, dass man diese zwei Taster weiterhin gut bedienen kann. Insbesondere wenn man das Board in den Programmierungsmodus setzen will. Hierzu müssen beide Taster getrückt werden. (Siehe Wiki:  Firmwarepdate)
 
 ## Einschalten (Taster RST - Reset)
 
