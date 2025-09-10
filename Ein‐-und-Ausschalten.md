@@ -4,14 +4,22 @@ Aufgrund der Baugröße wurde ein Kompromiss eingegangen. Man kann das Device in
 
 Für eine längere Zeit ist es natürlich auf möglich, einfach den Stecker des Akkus herauszusziehen um das Gerät einfach von der Stromversorgung zu trennen.
 
-## Einschalten (RST - Reset)
+Die einzigen zwei Taster auf der Platine sind 
+
+* RST - Reset
+* 9 - Funktionstaster (Interne Bezeichnung PIN 9)
+
+![Buttons vergrößert](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/wemos_pico_buttons.png)
+
+
+## Einschalten (Taster RST - Reset)
 
 Da das Gerät zum Beenden in den Deep Sleep Modus versetzt wird, erfolgt das "Aufwecken" einfach durch ein Druck auf die Reset Taste der ESP32 Platine. Das Gerät bootet dann und starten den Bluetooth Server. Dann kann vom Smartphone Client die Verbindung aufgebaut werden. Im Smartphone Client kann das Gerät mit der Funktion Scan gefunden werden. Dies jedes mal nach dem Start gemacht werden. In Plaung ist aktuell noch ein automatisch Reconnect seitens der Smartphone App. Dies ist aktuell noch nicht umgesetzt.
 
-![alt](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/device_on.png)
+![Pfeil auf Button RST](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/device_on.png)
 
-## Auschalten ()
+## Auschalten (Taster 9)
 
 Das Ausschalten, also das Gerät in den Deep Sleep Modus versetzen, erfolgt durch das Drücken der zweiten Taste für mehr als 10 Sekunden. Nach dem Erreichen des Deep Sleep Modus erlischt die Betriebskontrolllampe. Ein erneutest Starten erfolgt dann wie im Absatze "Einschalten" beschrieben.
 
-![alt](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/device_off.png)
+![Pfeil auf Taster 9](https://github.com/hesspet/Nasreddins-Secret-Listener/blob/main/Images/device_off.png)
