@@ -1,3 +1,5 @@
+## Board in Programmiermodus versetzen
+
 Im Gegensatz zu manch anderen Boards schaltet dieses Board nicht beim Einstecken des USB Kabels, vom PC aus, in den Programmierungsmodus. Dies muss vor dem Update manuell gemacht werden. Die Umschaltung erfolgt über die beiden Taster.
 
 Die genaue Sequenz ist
