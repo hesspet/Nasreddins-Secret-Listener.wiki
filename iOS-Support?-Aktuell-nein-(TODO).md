@@ -1,3 +1,5 @@
+## Keine Entwicklungsumgebung vorhanden
+
 Immer ein Diskussionspunkt in der Zauberrei.
 
 Rein theoretisch funktioniert MAUI natürlich auch unter iOS. Letzenendlich muss dazu natürlich dann eine Core Bluetoothanpassung gemacht werden. Nach meinen aktuellen Informationen scheint dies aber auch kein Hexenwerk zu sein.
