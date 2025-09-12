@@ -1,5 +1,8 @@
 ## TODO
 
+- Releases:
+  - ESP Code für einen einfachen Upload zur Verfügung stellen, so das ein unbedarfter Anwender diesen Teil nicht selbst kompilieren muss
+  - Google Android APK erstellen ggf. in die Paystore stellen (koste leider auch wieder Geld)
 - Möglichkeit zur Magnet-Kalibrierung direkt vom Smartphone aus (==TBD==)
 - Sammlung von Kunststückideen, z. B.:
   - „Which Hand“ – der Klassiker (==Video TBD==)
